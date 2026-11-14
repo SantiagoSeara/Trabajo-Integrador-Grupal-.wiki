@@ -27,3 +27,5 @@ python3 09_estadistica.py
 # 2. Módulos conectados (requieren instrumento_virtual.py activo en otra terminal)
 python3 05_cliente.py
 python3 10_informe.py
+
+# 3. Comprobación de funcionamiento (Guarda las mediciones arrojadas por python3 10_informe.py)
