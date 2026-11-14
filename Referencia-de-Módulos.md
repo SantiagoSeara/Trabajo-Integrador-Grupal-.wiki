@@ -1,8 +1,5 @@
----
-
 ### Página 3: `Referencia de Módulos`
 
-```markdown
 # Referencia de Módulos
 
 | Módulo | Funciones / Clases | Responsabilidad Principal |
