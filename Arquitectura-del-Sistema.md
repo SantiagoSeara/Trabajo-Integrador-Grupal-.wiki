@@ -1,6 +1,6 @@
 # Arquitectura del Sistema
 
-El proyecto está estructurado en **10 módulos desacoplados** (`01_identificacion.py` a `10_informe.py`) donde cada etapa resuelve una responsabilidad única y alimenta a la siguiente[cite: 22, 26, 28].
+El proyecto está estructurado en **10 módulos desacoplados** (`01_identificacion.py` a `10_informe.py`) donde cada etapa resuelve una responsabilidad única y alimenta a la siguiente.
 
 ## Flujo de Ejecución (`10_informe.py`)
 
