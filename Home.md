@@ -1,6 +1,6 @@
 # Wiki — Banco de Mediciones Automatizado en Python
 
-Documentación técnica y guía de arquitectura del **Trabajo Final Integrador (TFI)** de la materia **Programación** — *Tecnicatura Universitaria en Telecomunicaciones (UTN FRBA, Ciclo lectivo 2026)*[cite: 21].
+Documentación técnica y guía de arquitectura del **Trabajo Final Integrador (TFI)** de la materia **Programación** — *Tecnicatura Universitaria en Telecomunicaciones (UTN FRBA, Ciclo lectivo 2026)*.
 
 ## Equipo de Desarrollo
 * **Jorge Santiago Tolaba**
@@ -20,4 +20,4 @@ Documentación técnica y guía de arquitectura del **Trabajo Final Integrador (
 
 ## Resumen Ejecutivo
 
-El sistema automatiza la adquisición, validación y análisis estadístico de señales eléctricas mediante el estándar **SCPI** (*Standard Commands for Programmable Instruments*) sobre sockets TCP. Implementado íntegramente con la **biblioteca estándar de Python** (`socket`, `math`, `datetime`, `importlib`, `os`), opera sobre el simulador `instrumento_virtual.py` (osciloscopio **OWON ADS3202** y multímetro **OWON XDM1041**)[cite: 1, 12, 24, 26].
+El sistema automatiza la adquisición, validación y análisis estadístico de señales eléctricas mediante el estándar **SCPI** (*Standard Commands for Programmable Instruments*) sobre sockets TCP. Implementado íntegramente con la **biblioteca estándar de Python** (`socket`, `math`, `datetime`, `importlib`, `os`), opera sobre el simulador `instrumento_virtual.py` (osciloscopio **OWON ADS3202** y multímetro **OWON XDM1041**).
