@@ -13,7 +13,7 @@ $$\text{error} = \frac{|V_{\text{medido}} - V_{\text{teórico}}|}{|V_{\text{teó
 
 ### 2. Mostrame una prueba tuya y explicame qué error estaría detectando.
 * **Caso límite de redondeo en `02_magnitudes.py`:** `assert con_unidad(999.9999, "Hz") == "1 kHz"`. Detecta si el algoritmo eligió el prefijo métrico *antes* de redondear a tres decimales. Sin ese orden, devolvería `"1000 Hz"`, violando la regla de mantener el número escalado en el rango `[1, 999]`.
-* **Prueba negativa de forma de onda en `07_verificacion.py`:** `assert coincide(1.0, vrms_teorico(2.0)) is False`. Detecta una función de verificación defectuosa que devuelva siempre `True`. Una señal cuadrada de $2\text{ V}_{pp}$ tiene $V_{\text{RMS}} = 1\text{ V}$, distinto de los $707,1\text{ mV}$ correspondientes a una senoidal; por lo tanto, el comparador debe rechazarla.
+* **Prueba negativa de forma de onda en `07_verificacion.py`:** `assert coincide(1.0, vrms_teorico(2.0)) is False`. Detecta una función de verificación defectuosa que devuelva siempre `True`. Una señal cuadrada de $2\text{ V}_{pp}$ tiene $V_{\text{RMS}} = 1\text{ V}$ , distinto de los $707,1\text{ mV}$ correspondientes a una senoidal; por lo tanto, el comparador debe rechazarla.
 
 ---
 
