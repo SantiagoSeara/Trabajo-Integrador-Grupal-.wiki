@@ -1,7 +1,7 @@
 ### Página 5: `Guía de Defensa`
 
 
-# Guía de Defensa Oral
+# Guía de Defensa 
 
 Resumen de conceptos arquitectónicos evaluados en la instancia de defensa individual[cite: 26, 36]:
 
