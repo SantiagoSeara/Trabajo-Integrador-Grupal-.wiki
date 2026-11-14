@@ -29,3 +29,4 @@ python3 05_cliente.py
 python3 10_informe.py
 
 # 3. Comprobación de funcionamiento (Guarda las mediciones arrojadas por python3 10_informe.py)
+Mediciones_nuevas.log
