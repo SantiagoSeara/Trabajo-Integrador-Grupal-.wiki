@@ -5,7 +5,9 @@ Documentación técnica y guía de arquitectura del **Trabajo Final Integrador (
 ## Equipo de Desarrollo
 * **Jorge Santiago Tolaba**
 * **Santiago Agustín Seara**
-
+* **Arnaldo Paul Duran**
+* **Luca Sardanelli**
+* **Enrique Franco Dominguez**
 ---
 
 ## Navegación Rápida
