@@ -16,6 +16,7 @@ Documentación técnica y guía de arquitectura del **Trabajo Final Integrador (
 * [[Referencia de Módulos]] — Contrato de funciones, parámetros de entrada/salida y manejo de errores de cada script.
 * [[Validación y Estrategia de Pruebas]] — Diseño de tests unitarios (`assert`), uso de *mocks* y casos borde críticos.
 * [[Guía de Defensa]] — Fundamentos técnicos y respuestas clave sobre el diseño del banco de mediciones.
+* [[Preguntas del cuestionario]] - Existentes en el PDF otorgado por la cátedra
 ---
 
 ## Resumen Ejecutivo
